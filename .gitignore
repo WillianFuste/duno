@@ -1,3 +1,5 @@
+## Python
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -61,8 +63,6 @@ cover/
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
-db.sqlite3-wal
-db.sqlite3-shm
 
 # Flask stuff:
 instance/
@@ -97,7 +97,7 @@ ipython_config.py
 #   install all needed dependencies.
 # Pipfile.lock
 
-# uv
+# UV
 #   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
 #   This is especially recommended for binary packages to ensure reproducibility, and is more
 #   commonly ignored for libraries.
@@ -161,9 +161,6 @@ ENV/
 env.bak/
 venv.bak/
 
-# Conda environments
-conda-meta/
-
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -171,7 +168,7 @@ conda-meta/
 # Rope project settings
 .ropeproject
 
-# mkdocs/Zensical documentation
+# mkdocs documentation
 /site
 
 # mypy
@@ -223,3 +220,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated using ignr.py - github.com/Antrikshy/ignr.py
+
